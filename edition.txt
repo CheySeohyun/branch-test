@@ -5,3 +5,5 @@ third edition
 issue resolved
 
 new feature
+
+hotfix my solution
