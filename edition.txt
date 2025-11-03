@@ -6,4 +6,7 @@ issue resolved
 
 new feature
 
+
 hotfix my solution
+
+Hotfix team's solution
